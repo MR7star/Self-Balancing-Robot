@@ -8,11 +8,11 @@ The mechanical structure was designed as a compact chassis with internal section
 
 ### 2D chassis layout
 
-![2D chassis layout](assets/chassis-2d-layout.webp)
+![2D chassis layout](assets/chassis-2d-layout.jpeg)
 
 ### 3D chassis model
 
-![3D chassis model](assets/chassis-3d-model.webp)
+![3D chassis model](assets/chassis-3d-model.jpeg)
 
 ## Hardware Prototype
 
@@ -97,8 +97,8 @@ The ultrasonic driver uses TIM2 as a microsecond time base and avoids waiting sy
 ```text
 Self-Balancing-Robot/
 ├── assets/
-│   ├── chassis-2d-layout.webp
-│   ├── chassis-3d-model.webp
+│   ├── chassis-2d-layout.jpeg
+│   ├── chassis-3d-model.jpeg
 │   └── robot-prototype.mp4
 ├── Self_Balanceing_Robot.uvprojx
 ├── Self_Balanceing_Robot.uvoptx
