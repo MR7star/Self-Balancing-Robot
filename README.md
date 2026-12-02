@@ -4,21 +4,34 @@ An STM32F401-based embedded robotics project built using **bare-metal C** in Kei
 
 ## Project Design
 
-The mechanical structure was designed as a compact chassis with internal sections for arranging and supporting the robot's electronics. The CAD views below show the 2D layout and the corresponding 3D model.
+The robot chassis was designed as a compact frame with dedicated sections for mounting and organizing the electronics. The 2D layout and 3D CAD view are presented side by side below.
 
-### 2D chassis layout
-
-![2D chassis layout](assets/chassis-2d-layout.jpeg)
-
-### 3D chassis model
-
-![3D chassis model](assets/chassis-3d-model.jpeg)
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>2D Chassis Layout</strong><br/>
+      <img src="assets/chassis-2d-layout.jpeg" alt="2D chassis layout" width="100%"/>
+    </td>
+    <td align="center" width="50%">
+      <strong>3D CAD Model</strong><br/>
+      <img src="assets/chassis-3d-model.jpeg" alt="3D CAD model of the robot chassis" width="100%"/>
+    </td>
+  </tr>
+</table>
 
 ## Hardware Prototype
 
-The prototype video shows the assembled two-wheel robot platform, including its sensor and controller wiring. It provides a view of the physical hardware arrangement.
+The video below demonstrates the assembled robot prototype and its physical hardware arrangement.
 
-[Watch the robot prototype video](assets/robot-prototype.mp4)
+<p align="center">
+  <a href="assets/robot-prototype.mp4">
+    <img src="assets/chassis-3d-model.jpeg" alt="Open the robot prototype video" width="80%"/>
+  </a>
+  <br/>
+  <em>Click the preview image to open the prototype video.</em>
+</p>
+
+[Open robot-prototype.mp4](assets/robot-prototype.mp4)
 
 ## Features implemented
 
