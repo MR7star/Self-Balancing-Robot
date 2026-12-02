@@ -23,15 +23,7 @@ The robot chassis was designed as a compact frame with dedicated sections for mo
 
 The video below demonstrates the assembled robot prototype and its physical hardware arrangement.
 
-<p align="center">
-  <a href="assets/robot-prototype.mp4">
-    <img src="assets/chassis-3d-model.jpeg" alt="Open the robot prototype video" width="80%"/>
-  </a>
-  <br/>
-  <em>Click the preview image to open the prototype video.</em>
-</p>
-
-[Open robot-prototype.mp4](assets/robot-prototype.mp4)
+[Watch the robot prototype video](assets/robot-prototype.mp4)
 
 ## Features implemented
 
